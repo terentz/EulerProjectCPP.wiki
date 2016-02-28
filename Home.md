@@ -4,4 +4,5 @@ My Euler Project solutions are gathered into a single modular application, with 
 
 The repo includes a script - newEPF.sh - used for creating new problem files. 
 Usage: 
-`$ ./newEPF.sh *prob\_num* *ProbName*`
+
+`$ ./newEPF.sh <em>prob_num</em> <em>ProbName</em>`
